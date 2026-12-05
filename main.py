@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """news-image-20261205 entry: copy the pre-rendered front page to /output.
 
-The image (entry.png, 1024x1024 PNG, rendered by render.py from 32 verified
+The image (entry.png, 1024x1024 PNG, rendered by render.py from 16 verified
 world news stories for Saturday, 5 December 2026) is committed in this repo.
 This entrypoint uses only the Python 3 standard library with no network calls
 and copies the PNG byte-for-byte so repeated grader runs are identical.
